@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Buscador de Clima</h1>
+        
+        <div class="caja-busqueda">
+            <input type="text" id="ciudad" placeholder="Ej: Rosario, Cordoba, Madrid">
+            <button id="btnClima">Buscar</button>
+        </div>
+
+        <p id="estado"></p>
+
+        <div id="tarjeta-clima" class="card oculta">
+            <h2 id="nombre-ciudad"></h2>
+            <div class="clima-info">
+                <p><strong>Temperatura:</strong> <span id="temp"></span> °C</p>
+                <p><strong>Velocidad del viento:</strong> <span id="viento"></span> km/h</p>
+                <p><strong>Código de clima:</strong> <span id="codigo"></span></p>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
